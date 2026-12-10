@@ -1,0 +1,40 @@
+===== A_tiny =====
+              precision    recall  f1-score   support
+
+   Authentic     0.5319    0.3378    0.4132       148
+ Inauthentic     0.4432    0.6393    0.5235       122
+
+    accuracy                         0.4741       270
+   macro avg     0.4875    0.4886    0.4684       270
+weighted avg     0.4918    0.4741    0.4630       270
+
+===== B_small =====
+              precision    recall  f1-score   support
+
+   Authentic     1.0000    0.9730    0.9863       148
+ Inauthentic     0.9683    1.0000    0.9839       122
+
+    accuracy                         0.9852       270
+   macro avg     0.9841    0.9865    0.9851       270
+weighted avg     0.9857    0.9852    0.9852       270
+
+===== C_medium =====
+              precision    recall  f1-score   support
+
+   Authentic     1.0000    0.9865    0.9932       148
+ Inauthentic     0.9839    1.0000    0.9919       122
+
+    accuracy                         0.9926       270
+   macro avg     0.9919    0.9932    0.9925       270
+weighted avg     0.9927    0.9926    0.9926       270
+
+===== D_large =====
+              precision    recall  f1-score   support
+
+   Authentic     1.0000    0.9932    0.9966       148
+ Inauthentic     0.9919    1.0000    0.9959       122
+
+    accuracy                         0.9963       270
+   macro avg     0.9959    0.9966    0.9963       270
+weighted avg     0.9963    0.9963    0.9963       270
+

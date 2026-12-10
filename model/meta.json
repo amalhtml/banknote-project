@@ -1,0 +1,104 @@
+{
+  "features": [
+    "variance",
+    "skewness",
+    "curtosis",
+    "entropy"
+  ],
+  "class_names": {
+    "0": "Authentic",
+    "1": "Inauthentic"
+  },
+  "feature_ranges": {
+    "variance": [
+      -7.0421,
+      6.8248
+    ],
+    "skewness": [
+      -13.7731,
+      12.9516
+    ],
+    "curtosis": [
+      -5.2861,
+      17.9274
+    ],
+    "entropy": [
+      -8.5482,
+      2.4495
+    ]
+  },
+  "final_config": "D_large",
+  "final_params": {
+    "hidden_layer_sizes": [
+      64,
+      32,
+      16
+    ],
+    "activation": "tanh",
+    "learning_rate_init": 0.01,
+    "max_iter": 500
+  },
+  "test_metrics": {
+    "test_acc": 0.9962962962962963,
+    "precision": 0.991869918699187,
+    "recall": 1.0,
+    "f1": 0.9959183673469387
+  },
+  "samples": [
+    {
+      "features": {
+        "variance": 4.7114,
+        "skewness": 2.0755,
+        "curtosis": -0.2702,
+        "entropy": 1.2379
+      },
+      "true_label": "Authentic"
+    },
+    {
+      "features": {
+        "variance": 2.8232,
+        "skewness": 10.8513,
+        "curtosis": -3.1466,
+        "entropy": -3.9784
+      },
+      "true_label": "Authentic"
+    },
+    {
+      "features": {
+        "variance": 3.577,
+        "skewness": 2.4004,
+        "curtosis": 1.8908,
+        "entropy": 0.73231
+      },
+      "true_label": "Authentic"
+    },
+    {
+      "features": {
+        "variance": -1.8046,
+        "skewness": -6.8141,
+        "curtosis": 6.7019,
+        "entropy": 1.1681
+      },
+      "true_label": "Inauthentic"
+    },
+    {
+      "features": {
+        "variance": -4.6765,
+        "skewness": -5.6636,
+        "curtosis": 10.969,
+        "entropy": -0.33449
+      },
+      "true_label": "Inauthentic"
+    },
+    {
+      "features": {
+        "variance": -2.8829,
+        "skewness": 3.8964,
+        "curtosis": -0.1888,
+        "entropy": -1.1672
+      },
+      "true_label": "Inauthentic"
+    }
+  ],
+  "dataset": "UCI Banknote Authentication (id 267)"
+}

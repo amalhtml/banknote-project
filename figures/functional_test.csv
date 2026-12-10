@@ -1,0 +1,7 @@
+test,variance,skewness,curtosis,entropy,expected,predicted,confidence,result
+F1,4.7114,2.0755,-0.2702,1.2379,Authentic,Authentic,99.97%,PASS
+F2,2.8232,10.8513,-3.1466,-3.9784,Authentic,Authentic,99.97%,PASS
+F3,3.577,2.4004,1.8908,0.7323,Authentic,Authentic,99.97%,PASS
+F4,-1.8046,-6.8141,6.7019,1.1681,Inauthentic,Inauthentic,99.97%,PASS
+F5,-4.6765,-5.6636,10.969,-0.3345,Inauthentic,Inauthentic,99.97%,PASS
+F6,-2.8829,3.8964,-0.1888,-1.1672,Inauthentic,Inauthentic,99.98%,PASS

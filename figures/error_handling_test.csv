@@ -1,0 +1,10 @@
+test,expected,actual,result
+Missing value (variance empty),Rejected with error,Rejected: 'variance' is missing. Please enter a value.,PASS
+Missing value (all empty),Rejected with error,Rejected: 'variance' is missing. Please enter a value.,PASS
+Text input,Rejected with error,Rejected: 'skewness' must be a number (got 'abc').,PASS
+NaN input,Rejected with error,Rejected: 'curtosis' must be a finite number.,PASS
+Infinity input,Rejected with error,Rejected: 'entropy' must be a finite number.,PASS
+Extreme value (1e6),Rejected with error,"Rejected: 'variance' = 1e+06 is far outside the realistic range [-20.91, 20.69].",PASS
+Extreme negative (-1e6),Rejected with error,"Rejected: 'skewness' = -1e+06 is far outside the realistic range [-40.50, 39.68].",PASS
+Slightly outside training range,Accepted + warning,Accepted + warning,PASS
+Valid input,Accepted,Accepted,PASS
