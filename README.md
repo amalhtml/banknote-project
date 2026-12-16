@@ -3,7 +3,7 @@
 **Course:** CCS4602 Machine Learning  
 **Project:** Neural Network Group Project  
 **Group:** <Group Number>  
-**Members:** Nur Amalina binti Babah (227670), <Name 2 (ID)>, <Name 3 (ID)>, <Name 4 (ID)>
+**Members:** Nur Amalina binti Babah (227670), Nur Alya Nabilah Binti Muhammad Adzuan (228131), <Name 3 (ID)>, <Name 4 (ID)>
 
 ## Project Overview
 
