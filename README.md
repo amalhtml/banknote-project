@@ -120,7 +120,14 @@ The testing dataset was reserved for the final evaluation of the selected model.
 
 The following table presents the performance comparison of the four MLP configurations.
 
-**[Insert the results table from `figures/results_table.csv` here.]**
+### Model Performance Comparison
+
+| Config | Hidden Layers | Activation | Learning Rate | Max Iterations | Iterations Used | Converged | Parameters | Train Accuracy | Test Accuracy | Precision | Recall | F1 Score | CV F1 Mean | CV F1 Std | Train Time (s) |
+|---|---|---|---:|---:|---:|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| A_tiny | (2,) | ReLU | 0.001 | 50 | 50 | No | 13 | 0.5056 | 0.4741 | 0.4432 | 0.6393 | 0.5235 | 0.5517 | 0.0297 | 0.123 |
+| B_small | (8,) | ReLU | 0.001 | 300 | 300 | No | 49 | 0.9954 | 0.9852 | 0.9683 | 1.0000 | 0.9839 | 0.9939 | 0.0020 | 0.507 |
+| C_medium | (16, 8) | ReLU | 0.001 | 500 | 159 | Yes | 225 | 0.9991 | 0.9926 | 0.9839 | 1.0000 | 0.9919 | 0.9969 | 0.0025 | 0.314 |
+| D_large | (64, 32, 16) | Tanh | 0.01 | 500 | 33 | Yes | 2945 | 1.0000 | 0.9963 | 0.9919 | 1.0000 | 0.9959 | 1.0000 | 0.0000 | 0.180 |
 
 **Selected Final Model:** <Configuration Name>
 
