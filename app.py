@@ -38,7 +38,7 @@ def clear_inputs():
 with st.sidebar:
     st.header("About")
     st.write("A Multi-Layer Perceptron (MLP) neural network trained on the UCI Banknote "
-             "Authentication dataset (1,372 notes, 4 image features).")
+             "Authentication dataset (1,372 raw notes, 1,348 unique after removing 24 duplicates, 4 image features).")
     st.caption("This app uses numerical features extracted from banknote images. "
                "It does not scan images.")
     st.subheader("Model")

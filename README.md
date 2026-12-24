@@ -39,8 +39,9 @@ The trained MLP model is integrated into an interactive Streamlit application, a
 
 ### Class Distribution After Duplicate Removal
 
-- Authentic: 762 instances
+- Authentic: 738 instances (765 before removing 24 duplicates)
 - Inauthentic: 610 instances
+- Total: 1,348 instances
 
 ---
 
