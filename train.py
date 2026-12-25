@@ -47,13 +47,36 @@ sns.set_theme(style="whitegrid")
 def load_data() -> pd.DataFrame:
     if DATA_PATH.exists():
         print(f"Loading local file: {DATA_PATH}")
-        return pd.read_csv(DATA_PATH, header=None, names=FEATURES + [TARGET])
-    print("Local file not found; downloading with ucimlrepo (needs internet)...")
-    from ucimlrepo import fetch_ucirepo
-    ds = fetch_ucirepo(id=267)
-    df = ds.data.features.copy()
-    df.columns = FEATURES
-    df[TARGET] = ds.data.targets.iloc[:, 0].values
+        # Robust line-by-line parser: keeps only lines with 5 numeric values
+        # (4 features + class). Comment/header/blank/text lines are skipped.
+        rows, skipped = [], 0
+        with open(DATA_PATH, encoding="utf-8-sig") as f:
+            for line in f:
+                line = line.strip()
+                if not line:
+                    continue
+                parts = [p.strip() for p in line.replace(";", ",").replace("\t", ",").split(",")]
+                try:
+                    if len(parts) < 5:
+                        raise ValueError
+                    rows.append([float(p) for p in parts[:5]])
+                except ValueError:
+                    skipped += 1
+        if skipped:
+            print(f"WARNING: skipped {skipped} non-data line(s) (header/comment text) in the data file.")
+        if not rows:
+            raise ValueError("No numeric data rows found. Is this the right file?")
+        df = pd.DataFrame(rows, columns=FEATURES + [TARGET])
+    else:
+        print("Local file not found; downloading with ucimlrepo (needs internet)...")
+        from ucimlrepo import fetch_ucirepo
+        ds = fetch_ucirepo(id=267)
+        df = ds.data.features.copy()
+        df.columns = FEATURES
+        df[TARGET] = ds.data.targets.iloc[:, 0].values
+    df[TARGET] = df[TARGET].astype(int)
+    assert set(df[TARGET].unique()) <= {0, 1}, "Class column must contain only 0 and 1"
+    assert all(pd.api.types.is_float_dtype(df[f]) for f in FEATURES), "Features must be numeric"
     return df
 
 
